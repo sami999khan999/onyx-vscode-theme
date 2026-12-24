@@ -1,0 +1,42 @@
+{
+  "name": "onyx-theme",
+  "displayName": "Onyx",
+  "description": "Near black, neutral greys, one soft blue.",
+  "version": "0.1.0",
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package --readme-path MARKETPLACE.md --out release/"
+  },
+  "publisher": "sami999khan999",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sami999khan999/onyx-vscode-theme"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "onyx",
+    "black",
+    "neutral",
+    "minimal"
+  ],
+  "galleryBanner": {
+    "color": "#0a0a0a",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Onyx",
+        "uiTheme": "vs-dark",
+        "path": "./themes/onyx-color-theme.json"
+      }
+    ]
+  }
+}

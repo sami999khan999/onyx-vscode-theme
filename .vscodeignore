@@ -1,0 +1,6 @@
+.git/
+.gitignore
+*.vsix
+release/
+docs/
+README.md
