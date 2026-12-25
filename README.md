@@ -33,11 +33,11 @@ A dark theme made from the Onyx palette of my desktop ([dotfiles](https://github
 <p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
 <h3 align="center">Getting started</h3>
-<p align="center">The packaged theme is committed: install it, then pick it.</p>
+<p align="center">Download the packaged theme from the latest release, install it, then pick it.</p>
 
 ```sh
-git clone https://github.com/sami999khan999/onyx-vscode-theme.git
-code --install-extension onyx-vscode-theme/release/onyx-theme-0.1.0.vsix
+curl -LO https://github.com/sami999khan999/onyx-vscode-theme/releases/download/v0.1.0/onyx-theme-0.1.0.vsix
+code --install-extension onyx-theme-0.1.0.vsix
 # then Ctrl+K Ctrl+T → Onyx
 ```
 
@@ -53,16 +53,18 @@ code --install-extension onyx-vscode-theme/release/onyx-theme-0.1.0.vsix
 <p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
 <h3 align="center">Development</h3>
-<p align="center">One JSON file; package it and commit the <code>.vsix</code>.</p>
+<p align="center">One JSON file; GitHub Actions builds every push, and a version tag publishes a release.</p>
 
 ```sh
-npm run package      # release/onyx-theme-<version>.vsix (commit it)
+npm run package      # release/onyx-theme-<version>.vsix
 code --install-extension release/onyx-theme-*.vsix
+git tag v0.1.0 && git push origin v0.1.0      # the version in package.json: builds and publishes it
 ```
 
 ```
 themes/onyx-color-theme.json   the whole theme: workbench, syntax, terminal
-release/                          the packaged theme (committed)
+.github/workflows/release.yml     builds the .vsix, publishes it on a version tag
+MARKETPLACE.md                    the readme inside the package
 ```
 
 <p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
